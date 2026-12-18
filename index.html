@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Okunade Oluwafemi Joel · Full stack developer</title>
+<meta name="description" content="Full stack developer. I designed, built and run Docuee, a platform for supervising final year projects in Nigerian universities.">
+<meta property="og:title" content="Okunade Oluwafemi Joel · Full stack developer">
+<meta property="og:description" content="I designed, built and run Docuee, a platform for supervising final year projects in Nigerian universities.">
+<meta property="og:image" content="photo.jpg">
+<style>
+  :root {
+    --ink: #18181b;
+    --body: #3f3f46;
+    --muted: #71717a;
+    --line: #e4e4e7;
+    --soft: #f4f4f5;
+    --page: #ffffff;
+    --blue: #2563eb;
+    --blue-dark: #1d4ed8;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--body);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+
+  /* Who */
+  .intro { display: flex; gap: 24px; align-items: center; }
+  .intro img {
+    width: 104px; height: 104px; border-radius: 50%;
+    object-fit: cover; flex-shrink: 0; border: 1px solid var(--line);
+  }
+  h1 { margin: 0; font-size: 28px; line-height: 1.25; color: var(--ink); letter-spacing: -0.01em; }
+  .role { margin: 4px 0 0; font-size: 16px; color: var(--muted); }
+  .lead { margin: 28px 0 0; font-size: 17px; color: var(--body); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .btn {
+    display: inline-flex; align-items: center; height: 42px; padding: 0 16px;
+    border-radius: 10px; font-size: 15px; font-weight: 600; border: 1px solid var(--line);
+    color: var(--ink); background: #fff;
+  }
+  .btn:hover { text-decoration: none; background: var(--soft); }
+  .btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .btn.primary:hover { background: var(--blue-dark); }
+
+  /* Sections */
+  section { margin-top: 56px; }
+  h2 { margin: 0 0 6px; font-size: 22px; line-height: 1.3; color: var(--ink); }
+  h3 { margin: 32px 0 10px; font-size: 17px; color: var(--ink); }
+  p { margin: 12px 0 0; }
+  .sub { margin: 0; color: var(--muted); }
+  ul { margin: 12px 0 0; padding-left: 20px; }
+  li { margin-top: 8px; }
+  li strong { color: var(--ink); }
+
+  .video {
+    margin-top: 24px; border-radius: 14px; overflow: hidden;
+    border: 1px solid var(--line); background: var(--soft);
+    aspect-ratio: 16 / 9;
+  }
+  .video iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding: 0; list-style: none; }
+  .chips li {
+    margin: 0; font-size: 14px; padding: 4px 12px; border-radius: 999px;
+    background: var(--soft); border: 1px solid var(--line); color: var(--ink);
+  }
+
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+  .fact { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .fact b { display: block; font-size: 20px; color: var(--ink); line-height: 1.3; }
+  .fact span { font-size: 14px; color: var(--muted); }
+
+  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
+  footer p { margin: 0; }
+
+  @media (max-width: 600px) {
+    main { padding: 36px 20px 56px; }
+    .intro { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .intro img { width: 88px; height: 88px; }
+    h1 { font-size: 24px; }
+    .facts { grid-template-columns: 1fr; }
+    .btn { flex: 1 1 auto; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="intro">
+      <img src="photo.jpg" alt="Okunade Oluwafemi Joel">
+      <div>
+        <h1>Okunade Oluwafemi Joel</h1>
+        <p class="role">Full stack developer · Next.js, TypeScript, MongoDB</p>
+      </div>
+    </div>
+    <p class="lead">
+      I build complete web products, from the database to the screens people use every day.
+      For the past three years I have designed, built and run Docuee on my own: a platform
+      that brings final year project supervision in Nigerian universities into one place.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:okunadefemijoel99@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/oluwafemi-okunade-a36215185" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://docuee.com" target="_blank" rel="noopener">See Docuee live</a>
+    </div>
+  </header>
+
+  <section aria-labelledby="docuee">
+    <h2 id="docuee">Docuee</h2>
+    <p class="sub">Final year project supervision, in one place</p>
+    <p>
+      Final year projects in Nigerian universities usually run on paper, WhatsApp and email.
+      Students lose track of feedback, supervisors lose track of students, and departments
+      cannot see which projects are stuck. Docuee moves that whole process into one place,
+      from the first topic to the signed thesis.
+    </p>
+
+    <div class="video">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/L6lueEd-GDM?rel=0"
+        title="Docuee demo video"
+        loading="lazy"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+    <p class="sub" style="margin-top:8px">
+      Can't see the video? <a href="https://youtu.be/L6lueEd-GDM" target="_blank" rel="noopener">Watch it on YouTube</a>.
+    </p>
+
+    <h3>What I built</h3>
+    <ul>
+      <li><strong>A real time collaborative editor.</strong> Students write chapter by chapter, and supervisors comment and edit inside the same document.</li>
+      <li><strong>A stage by stage workflow.</strong> Topic approval, deadlines, submissions, corrections, grading and signing, with fines for missed deadlines if a supervisor turns them on.</li>
+      <li><strong>Integrity checks before every submission.</strong> Plagiarism and academic source checks, plus signals that show supervisors how much was pasted or written by AI.</li>
+      <li><strong>An institutional layer.</strong> School admin, head of department, supervisor and viewer roles, supervisor assignment by department, and bulk approvals.</li>
+      <li><strong>Everything around it.</strong> Card and bank payments, English and French, editing that works on a phone, and data controls.</li>
+    </ul>
+
+    <h3>Stack</h3>
+    <ul class="chips">
+      <li>Next.js 16</li>
+      <li>React</li>
+      <li>TypeScript</li>
+      <li>MongoDB</li>
+      <li>Convex</li>
+      <li>Liveblocks</li>
+      <li>TipTap</li>
+      <li>Clerk</li>
+      <li>Tailwind CSS</li>
+      <li>Paystack and Flutterwave</li>
+      <li>Vercel</li>
+    </ul>
+
+    <h3>Hard problems I solved</h3>
+    <ul>
+      <li><strong>Real time editing that stays stable across stages.</strong> One collaboration room per project, with a separate document for each stage, so students and supervisors never overwrite each other's work.</li>
+      <li><strong>Permissions across four roles.</strong> I designed a role based permission model for students, supervisors, heads of department and school admins, and audited every server action and API route against it.</li>
+      <li><strong>Plagiarism checks an early product can afford.</strong> Commercial scanning was too expensive, so I built a free academic source check on OpenAlex.</li>
+    </ul>
+
+    <h3>Where it stands</h3>
+    <div class="facts">
+      <div class="fact"><b>100+</b><span>users signed up</span></div>
+      <div class="fact"><b>Paying</b><span>the first students have paid</span></div>
+      <div class="fact"><b>Pilot</b><span>running in a university faculty in Lagos</span></div>
+    </div>
+    <p>
+      A faculty at a public university in Lagos is piloting Docuee, and I am working with a
+      polytechnic in Osun State towards adoption there and at two more polytechnics.
+    </p>
+  </section>
+
+  <footer>
+    <p>
+      I am looking for a full stack developer role, remote or in Lagos.
+      Write to me at <a href="mailto:okunadefemijoel99@gmail.com">okunadefemijoel99@gmail.com</a>.
+    </p>
+  </footer>
+
+</main>
+</body>
+</html>
